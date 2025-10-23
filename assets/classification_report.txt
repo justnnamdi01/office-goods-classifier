@@ -1,0 +1,14 @@
+                precision    recall  f1-score   support
+
+    calculator     0.1429    0.1667    0.1538         6
+         mouse     0.2500    0.5000    0.3333         6
+      notebook     0.0000    0.0000    0.0000         6
+           pen     0.0000    0.0000    0.0000         6
+        pencil     0.0000    0.0000    0.0000         6
+      scissors     0.1429    0.1667    0.1538         6
+       stapler     0.1667    0.1667    0.1667         6
+tape_dispenser     0.8571    1.0000    0.9231         6
+
+      accuracy                         0.2500        48
+     macro avg     0.1949    0.2500    0.2163        48
+  weighted avg     0.1949    0.2500    0.2163        48
